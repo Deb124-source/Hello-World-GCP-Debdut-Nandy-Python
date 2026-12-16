@@ -1,5 +1,7 @@
 from flask import Flask
-app2=Flask(__name__)
-@app2.route('/')
-def hello():
-  return 'Hello from GitHub!'
+
+app = Flask(__name__)
+
+@app.route("/")
+def home():
+    return "Hello World from Google Cloud!"
