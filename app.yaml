@@ -1,2 +1,2 @@
-runtime : python 3.11
+runtime : python 311
 entrypoint : gunicorn -b:$PORT main :app
